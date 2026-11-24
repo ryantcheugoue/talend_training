@@ -1,0 +1,26 @@
+{
+  "itemId" : "_KFfO0OdMEfGkvvVH-rLUiA",
+  "contextList" : [ {
+    "contextName" : "Default",
+    "repoId" : "_dnD1IOgJEfGj7LAbGvTVOg",
+    "parameterList" : [ {
+      "id" : "_doTLQOgJEfGj7LAbGvTVOg",
+      "name" : "cnx_snowflake_userId"
+    }, {
+      "id" : "_doTLQegJEfGj7LAbGvTVOg",
+      "name" : "cnx_snowflake_account"
+    }, {
+      "id" : "_doTLQugJEfGj7LAbGvTVOg",
+      "name" : "cnx_snowflake_warehouse"
+    }, {
+      "id" : "_doTLQ-gJEfGj7LAbGvTVOg",
+      "name" : "cnx_snowflake_password"
+    }, {
+      "id" : "_doTLROgJEfGj7LAbGvTVOg",
+      "name" : "cnx_snowflake_dbSchema"
+    }, {
+      "id" : "_doTLRegJEfGj7LAbGvTVOg",
+      "name" : "cnx_snowflake_database"
+    } ]
+  } ]
+}
