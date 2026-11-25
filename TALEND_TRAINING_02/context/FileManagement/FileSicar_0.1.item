@@ -1,4 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <talendfile:ContextType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmi:id="_tTZgQOgLEfGj7LAbGvTVOg" confirmationNeeded="false" hide="false" name="Default">
   <contextParameter xmi:id="_92WVMOgLEfGj7LAbGvTVOg" comment="" name="DirectoryFileSicar" prompt="DirectoryFileSicar?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_AoAvAOjREfGGRejt_HWuwA" comment="" name="DirectoryFileSicarArchive" prompt="DirectoryFileSicarArchive?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_uCLNkOjWEfGGRejt_HWuwA" comment="" name="DirectoryFileSicarOutput" prompt="DirectoryFileSicarOutput?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_8_xY0OjXEfGGRejt_HWuwA" comment="" name="stage_folder" prompt="stage_folder?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
 </talendfile:ContextType>

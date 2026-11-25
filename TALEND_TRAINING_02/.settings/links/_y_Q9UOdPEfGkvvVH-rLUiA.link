@@ -6,6 +6,15 @@
     "parameterList" : [ {
       "id" : "_92WVMOgLEfGj7LAbGvTVOg",
       "name" : "DirectoryFileSicar"
+    }, {
+      "id" : "_AoAvAOjREfGGRejt_HWuwA",
+      "name" : "DirectoryFileSicarArchive"
+    }, {
+      "id" : "_uCLNkOjWEfGGRejt_HWuwA",
+      "name" : "DirectoryFileSicarOutput"
+    }, {
+      "id" : "_8_xY0OjXEfGGRejt_HWuwA",
+      "name" : "stage_folder"
     } ]
   }, {
     "contextName" : "Default",
