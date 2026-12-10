@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<talendfile:ContextType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmi:id="_k4QeUPSgEfGjEOh7IWV_pA" confirmationNeeded="false" hide="false" name="Default">
+  <contextParameter xmi:id="_k4QeUfSgEfGjEOh7IWV_pA" comment="" name="nb_jours" prompt="nb_jours?" promptNeeded="false" repositoryContextId="built-in" type="id_Integer" value="31"/>
+</talendfile:ContextType>
