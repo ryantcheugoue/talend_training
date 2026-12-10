@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<talendfile:ContextType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmi:id="_P1J8gPJyEfGqd9xWsVaGwA" confirmationNeeded="false" hide="false" name="Default">
+  <contextParameter xmi:id="_P1J8gfJyEfGqd9xWsVaGwA" comment="" name="FileDirectory" prompt="FileDirectory?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_yiw7EPMiEfGqd9xWsVaGwA" comment="" name="FileDirectoryArchive" prompt="FileDirectoryArchive?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_TNtm8PMmEfGqd9xWsVaGwA" comment="" name="FileDirectoryOutput" prompt="FileDirectoryOutput?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+</talendfile:ContextType>

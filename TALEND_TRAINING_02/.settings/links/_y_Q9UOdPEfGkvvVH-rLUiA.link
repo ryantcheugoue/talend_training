@@ -39,7 +39,7 @@
       "name" : "cnx_snowflake_loginTimeout"
     }, {
       "id" : "_doTLROgJEfGj7LAbGvTVOg",
-      "name" : "cnx_snowflake_dbSchema"
+      "name" : "cnx_snowflake_dbSchema_raw"
     }, {
       "id" : "_V5zpA-geEfGj7LAbGvTVOg",
       "name" : "cnx_snowflake_jdbcUrlSuffix"
