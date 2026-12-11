@@ -5,7 +5,7 @@
     <contextParameter comment="" name="cnx_snowflake_account" prompt="cnx_snowflake_account?" promptNeeded="false" repositoryContextId="_dnD1IOgJEfGj7LAbGvTVOg" type="id_String" value="" internalId="_nJG_IPO6EfGqd9xWsVaGwA"/>
     <contextParameter comment="" name="cnx_snowflake_warehouse" prompt="cnx_snowflake_warehouse?" promptNeeded="false" repositoryContextId="_dnD1IOgJEfGj7LAbGvTVOg" type="id_String" value="" internalId="_nJG_IfO6EfGqd9xWsVaGwA"/>
     <contextParameter comment="" name="cnx_snowflake_password" prompt="cnx_snowflake_password?" promptNeeded="false" repositoryContextId="_dnD1IOgJEfGj7LAbGvTVOg" type="id_Password" value="" internalId="_nJG_IvO6EfGqd9xWsVaGwA"/>
-    <contextParameter comment="" name="cnx_snowflake_dbSchema_raw" prompt="cnx_snowflake_dbSchema_raw?" promptNeeded="false" repositoryContextId="_dnD1IOgJEfGj7LAbGvTVOg" type="id_String" value="" internalId="_nJG_I_O6EfGqd9xWsVaGwA"/>
+    <contextParameter comment="" name="cnx_snowflake_dbSchema_bronze" prompt="cnx_snowflake_dbSchema_bronze?" promptNeeded="false" repositoryContextId="_dnD1IOgJEfGj7LAbGvTVOg" type="id_String" value="" internalId="_nJG_I_O6EfGqd9xWsVaGwA"/>
     <contextParameter comment="" name="cnx_snowflake_database" prompt="cnx_snowflake_database?" promptNeeded="false" repositoryContextId="_dnD1IOgJEfGj7LAbGvTVOg" type="id_String" value="" internalId="_nJG_JPO6EfGqd9xWsVaGwA"/>
     <contextParameter comment="" name="cnx_snowflake_jdbcParameters" prompt="cnx_snowflake_jdbcParameters?" promptNeeded="false" repositoryContextId="_dnD1IOgJEfGj7LAbGvTVOg" type="id_String" value="" internalId="_nJG_JfO6EfGqd9xWsVaGwA"/>
     <contextParameter comment="" name="cnx_snowflake_loginTimeout" prompt="cnx_snowflake_loginTimeout?" promptNeeded="false" repositoryContextId="_dnD1IOgJEfGj7LAbGvTVOg" type="id_Integer" value="" internalId="_nJG_JvO6EfGqd9xWsVaGwA"/>
@@ -298,8 +298,8 @@
         <mapperTableEntries name="ville" expression="row1.ville " type="id_String" nullable="true"/>
         <mapperTableEntries name="segment" expression="row1.segment " type="id_String" nullable="true"/>
         <mapperTableEntries name="consentement_marketing" expression="row1.consentement_marketing " type="id_Boolean" nullable="true"/>
-        <mapperTableEntries name="porteur_carte" expression="row5.event_id!=null &amp;&amp; row5.event_id>0 &amp;&amp; row5.resiliation==0 " type="id_Boolean" nullable="true"/>
-        <mapperTableEntries name="solde_points" expression="row5.points == null ? 0 : row5.points " type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="porteur_carte" expression="row5.nb_events!=null &amp;&amp; row5.nb_events>0 &amp;&amp; row5.nb_resiliations==0 " type="id_Boolean" nullable="true"/>
+        <mapperTableEntries name="solde_points" expression="row5.nb_points!=null ? row5.nb_points : null " type="id_Integer" nullable="true"/>
       </outputTables>
       <inputTables sizeState="INTERMEDIATE" name="row1" matchingMode="UNIQUE_MATCH" lookupMode="LOAD_ONCE">
         <mapperTableEntries name="client_id" type="id_Integer" nullable="true"/>
@@ -312,8 +312,9 @@
       <inputTables sizeState="INTERMEDIATE" name="row5" matchingMode="UNIQUE_MATCH" lookupMode="LOAD_ONCE">
         <mapperTableEntries name="event_id" expression="" type="id_Integer" nullable="true"/>
         <mapperTableEntries name="client_id" expression="row1.client_id " type="id_Integer" nullable="true" operator="="/>
-        <mapperTableEntries name="points" type="id_Integer" nullable="true"/>
-        <mapperTableEntries name="resiliation" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="nb_events" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="nb_points" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="nb_resiliations" type="id_Integer" nullable="true"/>
       </inputTables>
     </nodeData>
   </node>
@@ -554,20 +555,20 @@
     <elementParameter field="DIRECTORY" name="JAVA_LIBRARY_PATH" value="C:\Talend-Studio-20250226_1030-V8.0.1\configuration\lib\java" show="false"/>
     <elementParameter field="TABLE" name="GROUPBYS">
       <elementValue elementRef="OUTPUT_COLUMN" value="client_id" id="0"/>
-      <elementValue elementRef="INPUT_COLUMN" value="event_id" id="1"/>
+      <elementValue elementRef="INPUT_COLUMN" value="client_id" id="1"/>
     </elementParameter>
     <elementParameter field="TABLE" name="OPERATIONS">
-      <elementValue elementRef="OUTPUT_COLUMN" value="event_id" id="0"/>
+      <elementValue elementRef="OUTPUT_COLUMN" value="nb_events" id="0"/>
       <elementValue elementRef="FUNCTION" value="count" id="1"/>
       <elementValue elementRef="INPUT_COLUMN" value="event_id" id="2"/>
       <elementValue elementRef="IGNORE_NULL" value="false" id="3"/>
-      <elementValue elementRef="OUTPUT_COLUMN" value="points" id="4"/>
+      <elementValue elementRef="OUTPUT_COLUMN" value="nb_points" id="4"/>
       <elementValue elementRef="FUNCTION" value="sum" id="5"/>
-      <elementValue elementRef="INPUT_COLUMN" value="event_id" id="6"/>
+      <elementValue elementRef="INPUT_COLUMN" value="points" id="6"/>
       <elementValue elementRef="IGNORE_NULL" value="false" id="7"/>
-      <elementValue elementRef="OUTPUT_COLUMN" value="resiliation" id="8"/>
-      <elementValue elementRef="FUNCTION" value="count" id="9"/>
-      <elementValue elementRef="INPUT_COLUMN" value="event_id" id="10"/>
+      <elementValue elementRef="OUTPUT_COLUMN" value="nb_resiliations" id="8"/>
+      <elementValue elementRef="FUNCTION" value="sum" id="9"/>
+      <elementValue elementRef="INPUT_COLUMN" value="resiliation" id="10"/>
       <elementValue elementRef="IGNORE_NULL" value="false" id="11"/>
     </elementParameter>
     <elementParameter field="TEXT" name="LIST_DELIMITER" value="&quot;,&quot;"/>
@@ -578,8 +579,9 @@
     <metadata connector="FLOW" name="tAggregateRow_1">
       <column comment="" key="true" length="-1" name="event_id" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="client_id" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
-      <column comment="" key="false" length="-1" name="points" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
-      <column comment="" key="false" length="-1" name="resiliation" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="nb_events" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="nb_points" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="nb_resiliations" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
     </metadata>
   </node>
   <connection connectorName="SUBJOB_OK" label="OnSubjobOk" lineStyle="1" metaname="tDBConnection_1" offsetLabelX="0" offsetLabelY="0" source="tDBConnection_1" target="tDBInput_1">
@@ -642,6 +644,11 @@
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="out" show="false"/>
   </connection>
   <connection connectorName="FLOW" label="row5" lineStyle="8" metaname="tAggregateRow_1" offsetLabelX="0" offsetLabelY="0" source="tAggregateRow_1" target="tMap_1">
+    <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER" show="false">
+      <elementValue elementRef="TRACE_COLUMN" value="nb_events" id="0"/>
+      <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true" id="1"/>
+      <elementValue elementRef="TRACE_COLUMN_CONDITION" value="" id="2"/>
+    </elementParameter>
     <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="row5" show="false"/>
   </connection>

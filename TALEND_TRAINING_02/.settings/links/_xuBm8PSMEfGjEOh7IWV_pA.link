@@ -17,7 +17,7 @@
       "name" : "cnx_snowflake_password"
     }, {
       "id" : "_doTLROgJEfGj7LAbGvTVOg",
-      "name" : "cnx_snowflake_dbSchema_raw"
+      "name" : "cnx_snowflake_dbSchema_bronze"
     }, {
       "id" : "_doTLRegJEfGj7LAbGvTVOg",
       "name" : "cnx_snowflake_database"

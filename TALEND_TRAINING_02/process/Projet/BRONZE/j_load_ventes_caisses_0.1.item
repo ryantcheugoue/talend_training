@@ -7,7 +7,7 @@
     <contextParameter comment="" name="cnx_snowflake_role" prompt="cnx_snowflake_role?" promptNeeded="false" repositoryContextId="_dnD1IOgJEfGj7LAbGvTVOg" type="id_String" value="" internalId="_e6_VougeEfGj7LAbGvTVOg"/>
     <contextParameter comment="" name="cnx_snowflake_warehouse" prompt="cnx_snowflake_warehouse?" promptNeeded="false" repositoryContextId="_dnD1IOgJEfGj7LAbGvTVOg" type="id_String" value="" internalId="_e6_Vo-geEfGj7LAbGvTVOg"/>
     <contextParameter comment="" name="cnx_snowflake_loginTimeout" prompt="cnx_snowflake_loginTimeout?" promptNeeded="false" repositoryContextId="_dnD1IOgJEfGj7LAbGvTVOg" type="id_Integer" value="" internalId="_e6_VpOgeEfGj7LAbGvTVOg"/>
-    <contextParameter comment="" name="cnx_snowflake_dbSchema_raw" prompt="cnx_snowflake_dbSchema_raw?" promptNeeded="false" repositoryContextId="_dnD1IOgJEfGj7LAbGvTVOg" type="id_String" value="" internalId="_e6_VpegeEfGj7LAbGvTVOg"/>
+    <contextParameter comment="" name="cnx_snowflake_dbSchema_bronze" prompt="cnx_snowflake_dbSchema_bronze?" promptNeeded="false" repositoryContextId="_dnD1IOgJEfGj7LAbGvTVOg" type="id_String" value="" internalId="_e6_VpegeEfGj7LAbGvTVOg"/>
     <contextParameter comment="" name="cnx_snowflake_jdbcUrlSuffix" prompt="cnx_snowflake_jdbcUrlSuffix?" promptNeeded="false" repositoryContextId="_dnD1IOgJEfGj7LAbGvTVOg" type="id_String" value="" internalId="_e6_VpugeEfGj7LAbGvTVOg"/>
     <contextParameter comment="" name="cnx_snowflake_userId" prompt="cnx_snowflake_userId?" promptNeeded="false" repositoryContextId="_dnD1IOgJEfGj7LAbGvTVOg" type="id_String" value="" internalId="_e6_Vp-geEfGj7LAbGvTVOg"/>
     <contextParameter comment="" name="cnx_snowflake_jdbcParameters" prompt="cnx_snowflake_jdbcParameters?" promptNeeded="false" repositoryContextId="_dnD1IOgJEfGj7LAbGvTVOg" type="id_String" value="" internalId="_e6_VqOgeEfGj7LAbGvTVOg"/>
@@ -143,7 +143,7 @@
     <elementParameter field="TEXT" name="configuration.snowflakeAuth.oauthUsername" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="configuration.snowflakeAuth.scope" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="configuration.warehouse" value="context.cnx_snowflake_warehouse"/>
-    <elementParameter field="TEXT" name="configuration.dbSchema" value="context.cnx_snowflake_dbSchema_raw"/>
+    <elementParameter field="TEXT" name="configuration.dbSchema" value="context.cnx_snowflake_dbSchema_bronze"/>
     <elementParameter field="TEXT" name="configuration.database" value="context.cnx_snowflake_database"/>
     <elementParameter field="CHECK" name="configuration.shareConnection" value="false"/>
     <elementParameter field="CHECK" name="configuration.autoCommit" value="true"/>
@@ -421,7 +421,7 @@
       <column comment="" key="false" length="-1" name="fichier_source" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
     </metadata>
     <nodeData xsi:type="TalendMapper:MapperData">
-      <uiProperties/>
+      <uiProperties shellMaximized="true"/>
       <varTables sizeState="INTERMEDIATE" name="Var" minimized="true"/>
       <outputTables sizeState="INTERMEDIATE" name="out">
         <mapperTableEntries name="ticket_id" expression="row1.ticket_id " type="id_String" nullable="true"/>
@@ -674,7 +674,7 @@
       <column comment="" key="false" length="-1" name="execution_id" nullable="true" pattern="" precision="-1" sourceType="" type="id_Long" originalLength="-1" usefulColumn="true"/>
     </metadata>
     <nodeData xsi:type="TalendMapper:MapperData">
-      <uiProperties/>
+      <uiProperties shellMaximized="true"/>
       <varTables sizeState="INTERMEDIATE" name="Var" minimized="true"/>
       <outputTables sizeState="INTERMEDIATE" name="sortie">
         <mapperTableEntries name="ticket_id" expression="row2.ticket_id " type="id_String" nullable="true"/>
@@ -894,7 +894,7 @@
     <elementParameter field="COLOR" name="SUBJOB_COLOR" value="0;93;185"/>
   </subjob>
   <subjob>
-    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true"/>
+    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true" show="false"/>
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tPrejob_1" show="false"/>
     <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="0;93;185"/>
     <elementParameter field="COLOR" name="SUBJOB_COLOR" value="0;93;185"/>

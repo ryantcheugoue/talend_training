@@ -5,7 +5,7 @@
     <contextParameter comment="" name="cnx_snowflake_account" prompt="cnx_snowflake_account?" promptNeeded="false" repositoryContextId="_dnD1IOgJEfGj7LAbGvTVOg" type="id_String" value="" internalId="_nJG_IPO6EfGqd9xWsVaGwA"/>
     <contextParameter comment="" name="cnx_snowflake_warehouse" prompt="cnx_snowflake_warehouse?" promptNeeded="false" repositoryContextId="_dnD1IOgJEfGj7LAbGvTVOg" type="id_String" value="" internalId="_nJG_IfO6EfGqd9xWsVaGwA"/>
     <contextParameter comment="" name="cnx_snowflake_password" prompt="cnx_snowflake_password?" promptNeeded="false" repositoryContextId="_dnD1IOgJEfGj7LAbGvTVOg" type="id_Password" value="" internalId="_nJG_IvO6EfGqd9xWsVaGwA"/>
-    <contextParameter comment="" name="cnx_snowflake_dbSchema_raw" prompt="cnx_snowflake_dbSchema_raw?" promptNeeded="false" repositoryContextId="_dnD1IOgJEfGj7LAbGvTVOg" type="id_String" value="" internalId="_nJG_I_O6EfGqd9xWsVaGwA"/>
+    <contextParameter comment="" name="cnx_snowflake_dbSchema_bronze" prompt="cnx_snowflake_dbSchema_bronze?" promptNeeded="false" repositoryContextId="_dnD1IOgJEfGj7LAbGvTVOg" type="id_String" value="" internalId="_nJG_I_O6EfGqd9xWsVaGwA"/>
     <contextParameter comment="" name="cnx_snowflake_database" prompt="cnx_snowflake_database?" promptNeeded="false" repositoryContextId="_dnD1IOgJEfGj7LAbGvTVOg" type="id_String" value="" internalId="_nJG_JPO6EfGqd9xWsVaGwA"/>
     <contextParameter comment="" name="cnx_snowflake_jdbcParameters" prompt="cnx_snowflake_jdbcParameters?" promptNeeded="false" repositoryContextId="_dnD1IOgJEfGj7LAbGvTVOg" type="id_String" value="" internalId="_nJG_JfO6EfGqd9xWsVaGwA"/>
     <contextParameter comment="" name="cnx_snowflake_loginTimeout" prompt="cnx_snowflake_loginTimeout?" promptNeeded="false" repositoryContextId="_dnD1IOgJEfGj7LAbGvTVOg" type="id_Integer" value="" internalId="_nJG_JvO6EfGqd9xWsVaGwA"/>
@@ -135,7 +135,7 @@
     <elementParameter field="PASSWORD" name="configuration.snowflakeAuth.password" value="context.cnx_snowflake_password"/>
     <elementParameter field="CLOSED_LIST" name="configuration.snowflakeAuth.grantType" value="CLIENT_CREDENTIALS" show="false"/>
     <elementParameter field="TEXT" name="configuration.warehouse" value="context.cnx_snowflake_warehouse"/>
-    <elementParameter field="TEXT" name="configuration.dbSchema" value="context.cnx_snowflake_dbSchema_raw"/>
+    <elementParameter field="TEXT" name="configuration.dbSchema" value="context.cnx_snowflake_dbSchema_bronze"/>
     <elementParameter field="TEXT" name="configuration.database" value="context.cnx_snowflake_database"/>
     <elementParameter field="CHECK" name="configuration.shareConnection" value="false"/>
     <elementParameter field="CHECK" name="configuration.autoCommit" value="true"/>
