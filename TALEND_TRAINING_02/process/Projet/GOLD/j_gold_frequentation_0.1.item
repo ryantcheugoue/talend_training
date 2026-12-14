@@ -248,7 +248,7 @@
     <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
     <metadata connector="FLOW" name="sortie">
       <column comment="" key="true" length="-1" name="date_sk" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
-      <column comment="" key="true" length="-1" name="magasin_id" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="true" length="-1" name="magasin_sk" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="visiteurs" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="tickets" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="capteur_ok" nullable="true" pattern="" precision="-1" sourceType="" type="id_Boolean" originalLength="-1" usefulColumn="true"/>
@@ -258,7 +258,7 @@
       <varTables sizeState="INTERMEDIATE" name="Var"/>
       <outputTables sizeState="INTERMEDIATE" name="sortie">
         <mapperTableEntries name="date_sk" expression="Integer.valueOf(TalendDate.formatDate(&quot;yyyyMMdd&quot;, row1.date_frequentation)) " type="id_Integer" nullable="true"/>
-        <mapperTableEntries name="magasin_id" expression="row1.magasin_id " type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="magasin_sk" expression="row1.magasin_id " type="id_Integer" nullable="true"/>
         <mapperTableEntries name="visiteurs" expression="row1.visiteurs " type="id_Integer" nullable="true"/>
         <mapperTableEntries name="tickets" expression="row5.nb_tickets " type="id_Integer" nullable="true"/>
         <mapperTableEntries name="capteur_ok" expression="row1.capteur_ok " type="id_Boolean" nullable="true"/>
@@ -439,7 +439,7 @@
     <elementParameter field="TEXT" name="DATASTORE_PATH" value="configuration.dataSet.dataStore" show="false"/>
     <metadata connector="FLOW" name="tDBOutput_1">
       <column comment="" key="true" length="-1" name="date_sk" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
-      <column comment="" key="true" length="-1" name="magasin_id" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="true" length="-1" name="magasin_sk" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="visiteurs" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="tickets" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="capteur_ok" nullable="true" pattern="" precision="-1" sourceType="" type="id_Boolean" originalLength="-1" usefulColumn="true"/>
