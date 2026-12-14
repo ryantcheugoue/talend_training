@@ -251,7 +251,7 @@
       <column comment="" key="true" length="-1" name="trimestre" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="date_debut" nullable="true" pattern="&quot;yyyy-MM-dd&quot;" precision="-1" sourceType="" type="id_Date" originalLength="-1" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="date_fin" nullable="true" pattern="&quot;yyyy-MM-dd&quot;" precision="-1" sourceType="" type="id_Date" originalLength="-1" usefulColumn="true"/>
-      <column comment="" key="false" length="-1" name="cout_logistique_unitaire" nullable="true" pattern="" precision="-1" sourceType="" type="id_Double" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="cout_logistique" nullable="true" pattern="" precision="-1" sourceType="" type="id_Double" originalLength="-1" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="fichier_source" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="maj_le" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="-1" sourceType="" type="id_Date" originalLength="-1" usefulColumn="true"/>
     </metadata>
@@ -267,7 +267,7 @@
         <mapperTableEntries name="trimestre" expression="row1.trimestre " type="id_String" nullable="true"/>
         <mapperTableEntries name="date_debut" expression="Var.date_debut " type="id_Date" nullable="true"/>
         <mapperTableEntries name="date_fin" expression="TalendDate.getLastDayOfMonth(TalendDate.addDate(Var.date_debut, 2, &quot;MM&quot;))" type="id_Date" nullable="true"/>
-        <mapperTableEntries name="cout_logistique_unitaire" expression="Double.valueOf(row1.cout_logistique_unitaire.replace(&quot;,&quot;, &quot;.&quot;)) " type="id_Double" nullable="true"/>
+        <mapperTableEntries name="cout_logistique" expression="Double.valueOf(row1.cout_logistique_unitaire.replace(&quot;,&quot;, &quot;.&quot;)) " type="id_Double" nullable="true"/>
         <mapperTableEntries name="fichier_source" expression="row1.fichier_source " type="id_String" nullable="true"/>
         <mapperTableEntries name="maj_le" expression="TalendDate.getCurrentDate() " type="id_Date" nullable="true"/>
       </outputTables>
@@ -326,7 +326,7 @@
       <column comment="" key="true" length="-1" name="trimestre" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="date_debut" nullable="true" pattern="&quot;yyyy-MM-dd&quot;" precision="-1" sourceType="" type="id_Date" originalLength="-1" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="date_fin" nullable="true" pattern="&quot;yyyy-MM-dd&quot;" precision="-1" sourceType="" type="id_Date" originalLength="-1" usefulColumn="true"/>
-      <column comment="" key="false" length="-1" name="cout_logistique_unitaire" nullable="true" pattern="" precision="-1" sourceType="" type="id_Double" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="cout_logistique" nullable="true" pattern="" precision="-1" sourceType="" type="id_Double" originalLength="-1" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="fichier_source" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="maj_le" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="-1" sourceType="" type="id_Date" originalLength="-1" usefulColumn="true"/>
     </metadata>
@@ -442,7 +442,7 @@
       <elementValue elementRef="TRACE_COLUMN" value="email" id="33"/>
       <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true" id="34"/>
       <elementValue elementRef="TRACE_COLUMN_CONDITION" value="" id="35"/>
-      <elementValue elementRef="TRACE_COLUMN" value="cout_logistique_unitaire" id="36"/>
+      <elementValue elementRef="TRACE_COLUMN" value="cout_logistique" id="36"/>
       <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true" id="37"/>
       <elementValue elementRef="TRACE_COLUMN_CONDITION" value="" id="38"/>
       <elementValue elementRef="TRACE_COLUMN" value="date_debut" id="39"/>
