@@ -294,7 +294,7 @@
         <mapperTableEntries name="canal" expression="&quot;magasin&quot;" type="id_String" nullable="true"/>
         <mapperTableEntries name="ticket_id" expression="Integer.valueOf(row1.ticket_id.trim())" type="id_Integer" nullable="true"/>
         <mapperTableEntries name="ligne_num" expression="Integer.valueOf(row1.ligne_num.trim())" type="id_Integer" nullable="true"/>
-        <mapperTableEntries name="date_vente" expression="TalendDate.parseDate(&quot;dd/MM/yyyy&quot;, row1.date_txt) " type="id_Date" nullable="true"/>
+        <mapperTableEntries name="date_vente" expression="Integer.valueOf(row1.magasin_id) != 17 ? TalendDate.parseDate(&quot;dd/MM/yyyy&quot;, row1.date_txt) : TalendDate.parseDate(&quot;MM/dd/yyyy&quot;, row1.date_txt) " type="id_Date" nullable="true"/>
         <mapperTableEntries name="heure" expression="row1.heure " type="id_String" nullable="true"/>
         <mapperTableEntries name="magasin_id" expression="Integer.valueOf(row1.magasin_id) " type="id_Integer" nullable="true"/>
         <mapperTableEntries name="client_id" expression="StringHandling.LEN(row1.client_id) > 0 ? Integer.valueOf(row1.client_id) : null" type="id_Integer" nullable="true"/>
